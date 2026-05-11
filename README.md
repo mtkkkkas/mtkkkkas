@@ -48,8 +48,7 @@
 ## 📊 Let's Connect
 
 <p align="center">
-<a href="YOUR_LINKEDIN_URL" target="blank"><img align="center" src="https://img.shields.io/badge/-LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Myat Thu Kyaw LinkedIn" /></a>
-<a href="mailto:your-email@example.com" target="blank"><img align="center" src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Myat Thu Kyaw" /></a>
+<a href="myatthukyaw726@gmain.com" target="blank"><img align="center" src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Myat Thu Kyaw" /></a>
 </p>
 
 ---
