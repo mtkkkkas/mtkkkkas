@@ -48,7 +48,7 @@
 ## 📊 Let's Connect
 
 <p align="center">
-<a href="myatthukyaw726@gmain.com" target="blank"><img align="center" src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Myat Thu Kyaw" /></a>
+<a href="myatthukyaw726@gmain.com" target="blank"><img align="center" src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Myat Thu Kyaw" />myatthukyaw726@gmail.com</a>
 </p>
 
 ---
